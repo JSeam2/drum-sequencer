@@ -5,7 +5,7 @@
 
 `default_nettype none
 
-module tb_sequencer (
+module tt_um_jseam_drum_sequencer (
     input  wire [7:0] ui_in,    // Switches for 8 step sequencer
     output wire [7:0] uo_out,   // Bit 0: trigger, Bit 1 to 3 is the step index
     input  wire [7:0] uio_in,   // unused
